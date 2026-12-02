@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vamshi Reddy Vem, Frontend Developer</title>
+    <meta
+      name="description"
+      content="Frontend Developer building React and TypeScript apps for insurance, financial services, mortgage, and retail e-commerce."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vamshi Reddy Vem, Frontend Developer" />
+    <meta
+      property="og:description"
+      content="React, TypeScript, and Next.js apps for insurance, financial services, mortgage, and retail e-commerce."
+    />
+    <meta property="og:url" content="https://vamshireddyvem.github.io/" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      // Set the theme before the page paints so it never flashes the wrong colors.
+      ;(function () {
+        var theme = null
+        try {
+          theme = localStorage.getItem('theme')
+        } catch (e) {}
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        }
+        document.documentElement.dataset.theme = theme
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
